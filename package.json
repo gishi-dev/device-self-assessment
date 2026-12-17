@@ -1,0 +1,11 @@
+{
+  "name": "device-self-assessment",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "dependencies": {},
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check model.js && node --check app.js"
+  }
+}
